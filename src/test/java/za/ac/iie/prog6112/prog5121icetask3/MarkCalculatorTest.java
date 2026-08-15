@@ -36,7 +36,7 @@ public class MarkCalculatorTest {
     public void calculateAverage_withValidMarks_returnCorrectAverage(){
         //Arrange
         //create an object of the class that we want to test.
-        MarkCalculator = new MarkCalculator();
+        MarkCalculator  calculator = new MarkCalculator();
         
         //Act 
         //calls calculateAverage using 40 and 50.
